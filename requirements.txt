@@ -1,0 +1,7 @@
+flask 
+openai 
+pdfplumber 
+requests 
+gspread 
+oauth2client 
+python-dotenv
